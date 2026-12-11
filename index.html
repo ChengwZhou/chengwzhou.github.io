@@ -23,13 +23,7 @@
       margin:0;
       color:var(--text);
       /* Soft, full-page pastel background; no image or external assets required. */
-      background-color:#f8fafc;
-      background-image:
-        radial-gradient(ellipse 50% 38% at 7% 8%, rgba(205,226,245,.60), transparent 78%),
-        radial-gradient(ellipse 46% 42% at 95% 31%, rgba(218,231,244,.52), transparent 80%),
-        radial-gradient(ellipse 58% 46% at 14% 91%, rgba(241,234,225,.50), transparent 80%),
-        linear-gradient(135deg,#fbfcfe 0%,#f4f8fb 48%,#fbfcfe 100%);
-      background-attachment:fixed;
+      background:#f8fafc;
       min-height:100vh;
       font:14px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
       -webkit-font-smoothing:antialiased;
@@ -139,10 +133,102 @@
       .section { padding:18px 0 20px; }
       .publication { grid-template-columns:38px minmax(0,1fr); gap:8px; }
     }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
+
+    /* ── Animated background blobs ─────────────────── */
+    .bg-blobs { position:fixed; inset:0; z-index:-1; overflow:hidden; pointer-events:none; }
+    .blob { position:absolute; border-radius:50%; filter:blur(80px); will-change:transform; }
+    .blob-1 {
+      width:700px; height:700px;
+      background:radial-gradient(circle at 40% 40%, rgba(147,210,255,.52), transparent 65%);
+      top:-200px; left:-220px;
+      animation:blobDrift1 22s ease-in-out infinite;
+    }
+    .blob-2 {
+      width:540px; height:540px;
+      background:radial-gradient(circle at 50% 50%, rgba(179,196,255,.44), transparent 65%);
+      top:25%; right:-140px;
+      animation:blobDrift2 28s ease-in-out infinite;
+    }
+    .blob-3 {
+      width:480px; height:480px;
+      background:radial-gradient(circle at 55% 40%, rgba(255,215,190,.40), transparent 65%);
+      bottom:6%; left:4%;
+      animation:blobDrift3 20s ease-in-out infinite;
+    }
+    .blob-4 {
+      width:360px; height:360px;
+      background:radial-gradient(circle at 50% 55%, rgba(190,230,255,.38), transparent 65%);
+      bottom:32%; right:12%;
+      animation:blobDrift1 32s ease-in-out infinite reverse;
+    }
+    @keyframes blobDrift1 {
+      0%,100% { transform:translate(0,0) scale(1); }
+      33%     { transform:translate(32px,-44px) scale(1.07); }
+      66%     { transform:translate(-22px,28px) scale(0.95); }
+    }
+    @keyframes blobDrift2 {
+      0%,100% { transform:translate(0,0) scale(1); }
+      40%     { transform:translate(-36px,32px) scale(1.08); }
+      70%     { transform:translate(22px,-22px) scale(0.94); }
+    }
+    @keyframes blobDrift3 {
+      0%,100% { transform:translate(0,0) scale(1); }
+      30%     { transform:translate(26px,36px) scale(0.93); }
+      65%     { transform:translate(-18px,-26px) scale(1.06); }
+    }
+
+    /* ── Hero entrance ──────────────────────────────── */
+    @keyframes fadeUp {
+      from { opacity:0; transform:translateY(18px); }
+      to   { opacity:1; transform:translateY(0); }
+    }
+    .hero h1     { animation:fadeUp .7s .05s ease both; }
+    .hero .role  { animation:fadeUp .7s .15s ease both; }
+    .hero .affil { animation:fadeUp .7s .22s ease both; }
+    .hero .bio   { animation:fadeUp .7s .32s ease both; }
+    .hero .links { animation:fadeUp .7s .42s ease both; }
+
+    /* ── Scroll reveal ──────────────────────────────── */
+    .reveal { opacity:0; transform:translateY(22px); transition:opacity .6s ease, transform .6s ease; }
+    .reveal.visible { opacity:1; transform:translateY(0); }
+
+    /* ── Card & item hover ──────────────────────────── */
+    .work-card { transition:transform .24s ease, box-shadow .24s ease; }
+    .work-card:hover { transform:translateY(-5px); box-shadow:0 20px 48px rgba(47,72,105,.14); }
+    .research-item { transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+    .research-item:hover { transform:translateY(-2px); box-shadow:0 6px 22px rgba(47,72,105,.09); border-color:rgba(35,95,146,.30); }
+
+    /* ── Nav animated underline ─────────────────────── */
+    .nav a { position:relative; transition:color .2s; }
+    .nav a::after { content:''; position:absolute; bottom:-2px; left:0; width:0; height:1.5px; background:var(--blue); transition:width .22s ease; }
+    .nav a:hover { text-decoration:none; color:var(--blue); }
+    .nav a:hover::after { width:100%; }
+
+    /* ── Link pills hover ───────────────────────────── */
+    .links a { transition:transform .18s ease, box-shadow .18s ease, background .18s ease; }
+    .links a:hover { transform:translateY(-2px); box-shadow:0 5px 16px rgba(47,72,105,.12); background:rgba(255,255,255,.92); text-decoration:none; }
+
+    /* ── Publication row hover ──────────────────────── */
+    .publication { border-radius:8px; padding:6px 6px; margin:-6px -6px; transition:background .18s ease; }
+    .publication:hover { background:rgba(255,255,255,.60); }
+
+    /* ── Reduced motion ─────────────────────────────── */
+    @media (prefers-reduced-motion:reduce) {
+      html { scroll-behavior:auto; }
+      .blob { animation:none; }
+      .hero h1,.hero .role,.hero .affil,.hero .bio,.hero .links { animation:none; opacity:1; transform:none; }
+      .reveal { opacity:1; transform:none; transition:none; }
+      .work-card,.research-item { transition:none; }
+    }
   </style>
 </head>
 <body>
+  <div class="bg-blobs" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="blob blob-4"></div>
+  </div>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#top">Chengwei Zhou</a>
@@ -321,5 +407,17 @@
   <footer>
     <div class="container">© 2026 Chengwei Zhou</div>
   </footer>
+  <script>
+    (function(){
+      if(!window.IntersectionObserver) return;
+      var io = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('visible'); } });
+      },{threshold:0.08});
+      document.querySelectorAll('.section,.work-card,.research-item,.publication').forEach(function(el){
+        el.classList.add('reveal');
+        io.observe(el);
+      });
+    })();
+  </script>
 </body>
 </html>
