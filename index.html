@@ -4,6 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
   <meta name="description" content="Chengwei Zhou is a Ph.D. student in Computer Engineering at Case Western Reserve University. Research in diffusion language models, efficient AI, biomedical AI, and edge intelligence.">
   <title>Chengwei Zhou</title>
   <style>
@@ -25,7 +28,7 @@
       /* Soft, full-page pastel background; no image or external assets required. */
       background:#f8fafc;
       min-height:100vh;
-      font:14px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+      font:14px/1.65 'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
       -webkit-font-smoothing:antialiased;
       text-rendering:optimizeLegibility;
     }
@@ -35,7 +38,7 @@
     img { max-width:100%; display:block; }
     h1,h2,h3,p { margin:0; }
     .container { width:min(var(--max),calc(100% - 40px)); margin:0 auto; }
-    .site-header { position:sticky; top:0; z-index:10; background:rgba(250,252,255,.81); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-bottom:1px solid var(--rule); }
+    .site-header { position:sticky; top:0; z-index:10; background:rgba(248,251,255,.90); backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px); border-bottom:1px solid rgba(35,95,146,.13); }
     .header-inner { display:flex; align-items:center; justify-content:space-between; gap:18px; min-height:58px; }
     .brand { color:var(--text); font-size:14px; font-weight:730; letter-spacing:.01em; }
     .nav { display:flex; gap:18px; flex-wrap:wrap; }
@@ -58,15 +61,16 @@
 
     .section { padding:22px 0 24px; border-top:1px solid var(--rule); scroll-margin-top:76px; }
     .section:first-of-type { border-top:0; }
-    h2 { font-size:17px; font-weight:730; letter-spacing:-.25px; margin-bottom:12px; }
+    h2 { font-size:17px; font-weight:730; letter-spacing:-.25px; margin-bottom:12px; display:flex; align-items:center; gap:10px; }
     .section-note { color:var(--sub); font-size:12.5px; margin:-2px 0 14px; }
 
     .research-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px 18px; }
     .research-item {
-      padding:12px 13px;
+      padding:12px 13px 12px 14px;
       border:1px solid var(--rule);
+      border-left:3px solid rgba(35,95,146,.28);
       border-radius:12px;
-      background:rgba(255,255,255,.64);
+      background:rgba(255,255,255,.68);
     }
     .research-item h3 { font-size:13.5px; font-weight:700; margin-bottom:2px; }
     .research-item p { color:var(--sub); font-size:12.9px; line-height:1.55; }
@@ -219,7 +223,70 @@
       .hero h1,.hero .role,.hero .affil,.hero .bio,.hero .links { animation:none; opacity:1; transform:none; }
       .reveal { opacity:1; transform:none; transition:none; }
       .work-card,.research-item { transition:none; }
+      .site-header::before { animation:none; }
+      .hero h1 { background:none; -webkit-text-fill-color:var(--text); color:var(--text); }
     }
+
+    /* ── Page accent shimmer bar ─────────────────────── */
+    .site-header { position:relative; }
+    .site-header::before {
+      content:'';
+      position:absolute;
+      top:0; left:0; right:0; height:3px;
+      background:linear-gradient(90deg,#1a5080 0%,#3b8cc4 25%,#80ccf0 50%,#3b8cc4 75%,#1a5080 100%);
+      background-size:200% 100%;
+      animation:shimmerBar 5s linear infinite;
+      z-index:1;
+    }
+    @keyframes shimmerBar {
+      0%   { background-position:100% 0; }
+      100% { background-position:-100% 0; }
+    }
+
+    /* ── Section h2 accent bar ───────────────────────── */
+    h2::before {
+      content:'';
+      display:inline-block;
+      flex-shrink:0;
+      width:4px; height:17px;
+      border-radius:2px;
+      background:linear-gradient(to bottom,#235f92,#64bce8);
+    }
+
+    /* ── Hero gradient name ──────────────────────────── */
+    .hero h1 {
+      background:linear-gradient(130deg,#1a4a7a 0%,#235f92 38%,#4a9fd4 100%);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      background-clip:text;
+      width:fit-content;
+    }
+
+    /* ── Work card top accent ────────────────────────── */
+    .work-card { border-top:3px solid #235f92; }
+
+    /* ── Dot-grid texture ────────────────────────────── */
+    .bg-dots {
+      position:fixed; inset:0; z-index:-1; pointer-events:none;
+      background-image:radial-gradient(circle, rgba(70,110,170,.08) 1px, transparent 1px);
+      background-size:28px 28px;
+    }
+
+    /* ── Publication venue badge ─────────────────────── */
+    .pub-venue {
+      display:inline-flex;
+      align-items:center;
+      font-size:11px; font-weight:600; letter-spacing:.02em;
+      color:#235f92;
+      background:rgba(35,95,146,.08);
+      border:1px solid rgba(35,95,146,.18);
+      border-radius:4px;
+      padding:1px 7px;
+      margin-top:3px;
+    }
+
+    /* ── Research item hover left border ─────────────── */
+    .research-item:hover { border-left-color:rgba(35,95,146,.70); }
   </style>
 </head>
 <body>
@@ -229,6 +296,7 @@
     <div class="blob blob-3"></div>
     <div class="blob blob-4"></div>
   </div>
+  <div class="bg-dots" aria-hidden="true"></div>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#top">Chengwei Zhou</a>
