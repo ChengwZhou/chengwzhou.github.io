@@ -25,8 +25,7 @@
     body {
       margin:0;
       color:var(--text);
-      /* Soft, full-page pastel background; no image or external assets required. */
-      background:#f8fafc;
+      background:linear-gradient(145deg,#eef2ff 0%,#f5f0ff 30%,#fff0fb 60%,#f0f9ff 100%);
       min-height:100vh;
       font:14px/1.65 'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
       -webkit-font-smoothing:antialiased;
@@ -38,7 +37,7 @@
     img { max-width:100%; display:block; }
     h1,h2,h3,p { margin:0; }
     .container { width:min(var(--max),calc(100% - 40px)); margin:0 auto; }
-    .site-header { position:sticky; top:0; z-index:10; background:rgba(248,251,255,.90); backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px); border-bottom:1px solid rgba(35,95,146,.13); }
+    .site-header { position:sticky; top:0; z-index:10; background:rgba(240,244,255,.82); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px); border-bottom:1px solid rgba(255,255,255,.60); box-shadow:0 1px 24px rgba(99,102,241,.08); }
     .header-inner { display:flex; align-items:center; justify-content:space-between; gap:18px; min-height:58px; }
     .brand { color:var(--text); font-size:14px; font-weight:730; letter-spacing:.01em; }
     .nav { display:flex; gap:18px; flex-wrap:wrap; }
@@ -53,13 +52,16 @@
     .links a {
       font-size:12.5px;
       color:var(--text);
-      background:rgba(255,255,255,.58);
-      border:1px solid var(--rule);
+      background:rgba(255,255,255,.55);
+      border:1px solid rgba(255,255,255,.80);
       border-radius:999px;
-      padding:7px 11px;
+      padding:7px 14px;
+      backdrop-filter:blur(8px);
+      -webkit-backdrop-filter:blur(8px);
+      box-shadow:0 2px 8px rgba(99,102,241,.08);
     }
 
-    .section { padding:22px 0 24px; border-top:1px solid var(--rule); scroll-margin-top:76px; }
+    .section { padding:22px 0 24px; border-top:1px solid rgba(255,255,255,.55); scroll-margin-top:76px; }
     .section:first-of-type { border-top:0; }
     h2 { font-size:17px; font-weight:730; letter-spacing:-.25px; margin-bottom:12px; display:flex; align-items:center; gap:10px; }
     .section-note { color:var(--sub); font-size:12.5px; margin:-2px 0 14px; }
@@ -67,21 +69,25 @@
     .research-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px 18px; }
     .research-item {
       padding:12px 13px 12px 14px;
-      border:1px solid var(--rule);
-      border-left:3px solid rgba(35,95,146,.28);
+      border:1px solid rgba(255,255,255,.75);
+      border-left:3px solid rgba(35,95,146,.40);
       border-radius:12px;
-      background:rgba(255,255,255,.68);
+      background:rgba(255,255,255,.60);
+      backdrop-filter:blur(12px);
+      -webkit-backdrop-filter:blur(12px);
     }
     .research-item h3 { font-size:13.5px; font-weight:700; margin-bottom:2px; }
     .research-item p { color:var(--sub); font-size:12.9px; line-height:1.55; }
 
     .work-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
     .work-card {
-      border:1px solid var(--rule);
+      border:1px solid rgba(255,255,255,.80);
       border-radius:var(--radius);
       overflow:hidden;
-      background:rgba(255,255,255,.94);
-      box-shadow:var(--shadow);
+      background:rgba(255,255,255,.65);
+      box-shadow:0 8px 32px rgba(99,102,241,.10), 0 1px 4px rgba(0,0,0,.06);
+      backdrop-filter:blur(16px);
+      -webkit-backdrop-filter:blur(16px);
     }
     .work-card img {
       width:100%;
@@ -105,8 +111,8 @@
     .highlights li {
       font-size:12.3px;
       color:#445160;
-      background:var(--soft);
-      border:1px solid var(--rule);
+      background:rgba(255,255,255,.55);
+      border:1px solid rgba(255,255,255,.75);
       border-radius:10px;
       padding:7px 9px;
     }
@@ -122,7 +128,7 @@
     .pub-authors strong { font-weight:650; color:#465366; }
 
     .contact-line { display:flex; flex-wrap:wrap; gap:8px 22px; color:#405060; font-size:13px; }
-    footer { padding:12px 0 28px; color:#8a96a3; border-top:1px solid var(--rule); font-size:12px; }
+    footer { padding:12px 0 28px; color:#8a96a3; border-top:1px solid rgba(255,255,255,.55); font-size:12px; }
 
     @media (max-width: 860px) {
       .work-grid { grid-template-columns:1fr; }
@@ -140,30 +146,36 @@
 
     /* ── Animated background blobs ─────────────────── */
     .bg-blobs { position:fixed; inset:0; z-index:-1; overflow:hidden; pointer-events:none; }
-    .blob { position:absolute; border-radius:50%; filter:blur(80px); will-change:transform; }
+    .blob { position:absolute; border-radius:50%; filter:blur(60px); will-change:transform; }
     .blob-1 {
-      width:700px; height:700px;
-      background:radial-gradient(circle at 40% 40%, rgba(147,210,255,.52), transparent 65%);
-      top:-200px; left:-220px;
+      width:780px; height:780px;
+      background:radial-gradient(circle at 40% 40%, rgba(96,165,250,.62), transparent 60%);
+      top:-220px; left:-240px;
       animation:blobDrift1 22s ease-in-out infinite;
     }
     .blob-2 {
-      width:540px; height:540px;
-      background:radial-gradient(circle at 50% 50%, rgba(179,196,255,.44), transparent 65%);
-      top:25%; right:-140px;
+      width:600px; height:600px;
+      background:radial-gradient(circle at 50% 50%, rgba(167,139,250,.58), transparent 60%);
+      top:20%; right:-160px;
       animation:blobDrift2 28s ease-in-out infinite;
     }
     .blob-3 {
-      width:480px; height:480px;
-      background:radial-gradient(circle at 55% 40%, rgba(255,215,190,.40), transparent 65%);
-      bottom:6%; left:4%;
+      width:520px; height:520px;
+      background:radial-gradient(circle at 55% 40%, rgba(249,168,212,.52), transparent 60%);
+      bottom:4%; left:2%;
       animation:blobDrift3 20s ease-in-out infinite;
     }
     .blob-4 {
-      width:360px; height:360px;
-      background:radial-gradient(circle at 50% 55%, rgba(190,230,255,.38), transparent 65%);
-      bottom:32%; right:12%;
+      width:420px; height:420px;
+      background:radial-gradient(circle at 50% 55%, rgba(52,211,153,.46), transparent 60%);
+      bottom:28%; right:8%;
       animation:blobDrift1 32s ease-in-out infinite reverse;
+    }
+    .blob-5 {
+      width:340px; height:340px;
+      background:radial-gradient(circle at 50% 50%, rgba(251,191,36,.38), transparent 60%);
+      top:50%; left:38%;
+      animation:blobDrift2 24s ease-in-out infinite reverse;
     }
     @keyframes blobDrift1 {
       0%,100% { transform:translate(0,0) scale(1); }
@@ -295,6 +307,7 @@
     <div class="blob blob-2"></div>
     <div class="blob blob-3"></div>
     <div class="blob blob-4"></div>
+    <div class="blob blob-5"></div>
   </div>
   <div class="bg-dots" aria-hidden="true"></div>
   <header class="site-header">
