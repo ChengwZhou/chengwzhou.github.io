@@ -11,13 +11,13 @@
   <title>Chengwei Zhou</title>
   <style>
     :root {
-      --text:#223040;
-      --sub:#5b6b7b;
-      --blue:#235f92;
-      --rule:rgba(117,143,169,.19);
-      --soft:rgba(246,249,252,.85);
+      --text:#dde6f0;
+      --sub:#7a92a8;
+      --blue:#60a5fa;
+      --rule:rgba(255,255,255,.10);
+      --soft:rgba(255,255,255,.07);
       --max:920px;
-      --shadow:0 7px 25px rgba(47,72,105,.065);
+      --shadow:0 8px 32px rgba(0,0,0,.40);
       --radius:14px;
     }
     * { box-sizing:border-box; }
@@ -25,7 +25,7 @@
     body {
       margin:0;
       color:var(--text);
-      background:linear-gradient(145deg,#f0fffe 0%,#e8f6ff 30%,#f0f7ff 65%,#f0fff8 100%);
+      background:linear-gradient(145deg,#080e1a 0%,#0d1530 35%,#091422 65%,#0a1818 100%);
       min-height:100vh;
       font:14px/1.65 'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
       -webkit-font-smoothing:antialiased;
@@ -37,7 +37,7 @@
     img { max-width:100%; display:block; }
     h1,h2,h3,p { margin:0; }
     .container { width:min(var(--max),calc(100% - 40px)); margin:0 auto; }
-    .site-header { position:sticky; top:0; z-index:10; background:rgba(240,244,255,.82); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px); border-bottom:1px solid rgba(255,255,255,.60); box-shadow:0 1px 24px rgba(99,102,241,.08); }
+    .site-header { position:sticky; top:0; z-index:10; background:rgba(8,14,26,.80); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px); border-bottom:1px solid rgba(255,255,255,.08); box-shadow:0 1px 24px rgba(0,0,0,.30); }
     .header-inner { display:flex; align-items:center; justify-content:space-between; gap:18px; min-height:58px; }
     .brand { color:var(--text); font-size:14px; font-weight:730; letter-spacing:.01em; }
     .nav { display:flex; gap:18px; flex-wrap:wrap; }
@@ -45,20 +45,20 @@
 
     .hero { padding:44px 0 26px; }
     .hero h1 { font-size:36px; font-weight:760; letter-spacing:-1.2px; line-height:1.1; margin-bottom:8px; }
-    .hero .role { font-size:15px; color:#364152; }
+    .hero .role { font-size:15px; color:#94b4cc; }
     .hero .affil { color:var(--sub); margin-top:2px; }
-    .hero .bio { margin-top:16px; max-width:790px; color:#394555; }
+    .hero .bio { margin-top:16px; max-width:790px; color:#9db8cc; }
     .links { display:flex; flex-wrap:wrap; gap:8px 12px; margin-top:16px; }
     .links a {
       font-size:12.5px;
       color:var(--text);
-      background:rgba(255,255,255,.55);
-      border:1px solid rgba(255,255,255,.80);
+      background:rgba(255,255,255,.07);
+      border:1px solid rgba(255,255,255,.12);
       border-radius:999px;
       padding:7px 14px;
       backdrop-filter:blur(8px);
       -webkit-backdrop-filter:blur(8px);
-      box-shadow:0 2px 8px rgba(99,102,241,.08);
+      box-shadow:0 2px 8px rgba(0,0,0,.20);
     }
 
     .section { padding:22px 0 24px; border-top:1px solid rgba(255,255,255,.55); scroll-margin-top:76px; }
@@ -69,10 +69,10 @@
     .research-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px 18px; }
     .research-item {
       padding:12px 13px 12px 14px;
-      border:1px solid rgba(255,255,255,.75);
-      border-left:3px solid rgba(35,95,146,.40);
+      border:1px solid rgba(255,255,255,.09);
+      border-left:3px solid rgba(96,165,250,.45);
       border-radius:12px;
-      background:rgba(255,255,255,.60);
+      background:rgba(10,18,36,.55);
       backdrop-filter:blur(12px);
       -webkit-backdrop-filter:blur(12px);
     }
@@ -81,11 +81,11 @@
 
     .work-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
     .work-card {
-      border:1px solid rgba(255,255,255,.80);
+      border:1px solid rgba(255,255,255,.10);
       border-radius:var(--radius);
       overflow:hidden;
-      background:rgba(255,255,255,.65);
-      box-shadow:0 8px 32px rgba(99,102,241,.10), 0 1px 4px rgba(0,0,0,.06);
+      background:rgba(10,18,36,.65);
+      box-shadow:0 8px 32px rgba(0,0,0,.40), 0 1px 4px rgba(0,0,0,.20);
       backdrop-filter:blur(16px);
       -webkit-backdrop-filter:blur(16px);
     }
@@ -93,13 +93,13 @@
       width:100%;
       aspect-ratio: 16 / 9;
       object-fit:contain;
-      background:#ffffff;
-      border-bottom:1px solid var(--rule);
+      background:#0a1428;
+      border-bottom:1px solid rgba(255,255,255,.08);
     }
     .work-body { padding:14px 14px 15px; }
     .work-body h3 { font-size:14px; line-height:1.35; font-weight:730; margin-bottom:6px; }
     .work-meta { color:var(--sub); font-size:12px; margin-bottom:8px; }
-    .work-body p { color:#3d4857; font-size:12.9px; line-height:1.58; }
+    .work-body p { color:#8aa4ba; font-size:12.9px; line-height:1.58; }
     .highlights {
       margin:11px 0 0;
       padding:0;
@@ -110,9 +110,9 @@
     }
     .highlights li {
       font-size:12.3px;
-      color:#445160;
-      background:rgba(255,255,255,.55);
-      border:1px solid rgba(255,255,255,.75);
+      color:#90aec0;
+      background:rgba(255,255,255,.06);
+      border:1px solid rgba(255,255,255,.10);
       border-radius:10px;
       padding:7px 9px;
     }
@@ -125,10 +125,10 @@
     .pub-title a { color:var(--text); }
     .pub-title a:hover { color:var(--blue); }
     .pub-authors, .pub-venue { color:var(--sub); font-size:12.4px; line-height:1.45; margin-top:1px; }
-    .pub-authors strong { font-weight:650; color:#465366; }
+    .pub-authors strong { font-weight:650; color:#b0cce0; }
 
-    .contact-line { display:flex; flex-wrap:wrap; gap:8px 22px; color:#405060; font-size:13px; }
-    footer { padding:12px 0 28px; color:#8a96a3; border-top:1px solid rgba(255,255,255,.55); font-size:12px; }
+    .contact-line { display:flex; flex-wrap:wrap; gap:8px 22px; color:#8aa4ba; font-size:13px; }
+    footer { padding:12px 0 28px; color:#445566; border-top:1px solid rgba(255,255,255,.08); font-size:12px; }
 
     @media (max-width: 860px) {
       .work-grid { grid-template-columns:1fr; }
@@ -222,11 +222,11 @@
 
     /* ── Link pills hover ───────────────────────────── */
     .links a { transition:transform .18s ease, box-shadow .18s ease, background .18s ease; }
-    .links a:hover { transform:translateY(-2px); box-shadow:0 5px 16px rgba(47,72,105,.12); background:rgba(255,255,255,.92); text-decoration:none; }
+    .links a:hover { transform:translateY(-2px); box-shadow:0 5px 16px rgba(0,0,0,.30); background:rgba(255,255,255,.12); text-decoration:none; }
 
     /* ── Publication row hover ──────────────────────── */
     .publication { border-radius:8px; padding:6px 6px; margin:-6px -6px; transition:background .18s ease; }
-    .publication:hover { background:rgba(255,255,255,.60); }
+    .publication:hover { background:rgba(255,255,255,.05); }
 
     /* ── Reduced motion ─────────────────────────────── */
     @media (prefers-reduced-motion:reduce) {
@@ -236,7 +236,7 @@
       .reveal { opacity:1; transform:none; transition:none; }
       .work-card,.research-item { transition:none; }
       .site-header::before { animation:none; }
-      .hero h1 { background:none; -webkit-text-fill-color:var(--text); color:var(--text); }
+      .hero h1 { background:none; -webkit-text-fill-color:#dde6f0; color:#dde6f0; }
     }
 
     /* ── Page accent shimmer bar ─────────────────────── */
@@ -245,7 +245,7 @@
       content:'';
       position:absolute;
       top:0; left:0; right:0; height:3px;
-      background:linear-gradient(90deg,#1a5080 0%,#3b8cc4 25%,#80ccf0 50%,#3b8cc4 75%,#1a5080 100%);
+      background:linear-gradient(90deg,#0ea5e9 0%,#6366f1 25%,#34d399 50%,#6366f1 75%,#0ea5e9 100%);
       background-size:200% 100%;
       animation:shimmerBar 5s linear infinite;
       z-index:1;
@@ -262,12 +262,12 @@
       flex-shrink:0;
       width:4px; height:17px;
       border-radius:2px;
-      background:linear-gradient(to bottom,#235f92,#64bce8);
+      background:linear-gradient(to bottom,#60a5fa,#34d399);
     }
 
     /* ── Hero gradient name ──────────────────────────── */
     .hero h1 {
-      background:linear-gradient(130deg,#1a4a7a 0%,#235f92 38%,#4a9fd4 100%);
+      background:linear-gradient(130deg,#60a5fa 0%,#818cf8 45%,#34d399 100%);
       -webkit-background-clip:text;
       -webkit-text-fill-color:transparent;
       background-clip:text;
@@ -275,12 +275,12 @@
     }
 
     /* ── Work card top accent ────────────────────────── */
-    .work-card { border-top:3px solid #235f92; }
+    .work-card { border-top:2px solid rgba(96,165,250,.50); }
 
     /* ── Dot-grid texture ────────────────────────────── */
     .bg-dots {
       position:fixed; inset:0; z-index:-1; pointer-events:none;
-      background-image:radial-gradient(circle, rgba(70,110,170,.08) 1px, transparent 1px);
+      background-image:radial-gradient(circle, rgba(96,165,250,.12) 1px, transparent 1px);
       background-size:28px 28px;
     }
 
@@ -289,16 +289,16 @@
       display:inline-flex;
       align-items:center;
       font-size:11px; font-weight:600; letter-spacing:.02em;
-      color:#235f92;
-      background:rgba(35,95,146,.08);
-      border:1px solid rgba(35,95,146,.18);
+      color:#60a5fa;
+      background:rgba(96,165,250,.12);
+      border:1px solid rgba(96,165,250,.25);
       border-radius:4px;
       padding:1px 7px;
       margin-top:3px;
     }
 
     /* ── Research item hover left border ─────────────── */
-    .research-item:hover { border-left-color:rgba(35,95,146,.70); }
+    .research-item:hover { border-left-color:rgba(96,165,250,.85); }
   </style>
 </head>
 <body>
@@ -340,7 +340,7 @@
 
     <section id="about" class="section">
       <h2>About</h2>
-      <p style="max-width:800px;color:#394555;">My work bridges ML algorithms and real-world deployment constraints. On the <em>algorithm</em> side, I study diffusion language models, reinforcement learning, decoding strategies, and agentic reasoning. On the <em>systems</em> side, I work on efficient transformers, multimodal biomedical intelligence, and near-sensor computing for low-power settings. My current focus is on VLA models and world models for embodied AI.</p>
+      <p style="max-width:800px;color:#8aa4ba;">My work bridges ML algorithms and real-world deployment constraints. On the <em>algorithm</em> side, I study diffusion language models, reinforcement learning, decoding strategies, and agentic reasoning. On the <em>systems</em> side, I work on efficient transformers, multimodal biomedical intelligence, and near-sensor computing for low-power settings. My current focus is on VLA models and world models for embodied AI.</p>
     </section>
 
     <section id="research" class="section">
@@ -350,7 +350,7 @@
         <div class="research-item"><h3>Efficient AI Architectures</h3><p>Vision Transformer reparameterization, shallow models, spiking neural networks, and efficient representation learning.</p></div>
         <div class="research-item"><h3>Biomedical AI</h3><p>Adaptive multimodal medical intelligence, physiological sensing, EEG foundation models, and trustworthy clinical reasoning.</p></div>
         <div class="research-item"><h3>Edge &amp; Near-Sensor Intelligence</h3><p>Sensor-to-processor co-design, hardware-aware inference, and embedded or photonic AI systems for low-power deployment.</p></div>
-        <div class="research-item"><h3>VLA &amp; World Models <span style="font-size:11px;font-weight:600;color:#235f92;background:rgba(35,95,146,.1);border-radius:6px;padding:1px 6px;margin-left:4px;">Current Focus</span></h3><p>Vision-language-action models for embodied agents, and world models for learning environment dynamics, planning, and policy generalization.</p></div>
+        <div class="research-item"><h3>VLA &amp; World Models <span style="font-size:11px;font-weight:600;color:#34d399;background:rgba(52,211,153,.12);border-radius:6px;padding:1px 6px;margin-left:4px;">Current Focus</span></h3><p>Vision-language-action models for embodied agents, and world models for learning environment dynamics, planning, and policy generalization.</p></div>
       </div>
     </section>
 
