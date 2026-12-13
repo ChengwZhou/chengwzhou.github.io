@@ -9,16 +9,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
   <meta name="description" content="Chengwei Zhou is a Ph.D. student in Computer Engineering at Case Western Reserve University. Research in diffusion language models, efficient AI, biomedical AI, and edge intelligence.">
   <title>Chengwei Zhou</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%2360a5fa'/><stop offset='100%25' stop-color='%2334d399'/></linearGradient></defs><rect width='32' height='32' rx='8' fill='%230d1530'/><text x='16' y='22' font-family='Inter,system-ui,sans-serif' font-size='14' font-weight='700' fill='url(%23g)' text-anchor='middle'>CZ</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%231d4ed8'/><stop offset='100%25' stop-color='%23059669'/></linearGradient></defs><rect width='32' height='32' rx='8' fill='%23f0f4f8'/><text x='16' y='22' font-family='Inter,system-ui,sans-serif' font-size='14' font-weight='700' fill='url(%23g)' text-anchor='middle'>CZ</text></svg>">
   <style>
     :root {
-      --text:#dde6f0;
-      --sub:#7a92a8;
-      --blue:#60a5fa;
-      --rule:rgba(255,255,255,.10);
-      --soft:rgba(255,255,255,.07);
+      --text:#1e2d3d;
+      --sub:#5c7080;
+      --blue:#2563eb;
+      --rule:rgba(0,0,0,.10);
+      --soft:rgba(0,0,0,.04);
       --max:920px;
-      --shadow:0 8px 32px rgba(0,0,0,.40);
+      --shadow:0 4px 20px rgba(0,0,0,.08);
       --radius:14px;
     }
     * { box-sizing:border-box; }
@@ -26,7 +26,7 @@
     body {
       margin:0;
       color:var(--text);
-      background:linear-gradient(145deg,#080e1a 0%,#0d1530 35%,#091422 65%,#0a1818 100%);
+      background:#f7f9fc;
       min-height:100vh;
       font:14px/1.65 'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
       -webkit-font-smoothing:antialiased;
@@ -38,7 +38,7 @@
     img { max-width:100%; display:block; }
     h1,h2,h3,p { margin:0; }
     .container { width:min(var(--max),calc(100% - 40px)); margin:0 auto; }
-    .site-header { position:sticky; top:0; z-index:10; background:rgba(8,14,26,.80); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px); border-bottom:1px solid rgba(255,255,255,.08); box-shadow:0 1px 24px rgba(0,0,0,.30); }
+    .site-header { position:sticky; top:0; z-index:10; background:rgba(247,249,252,.92); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px); border-bottom:1px solid rgba(0,0,0,.08); box-shadow:0 1px 16px rgba(0,0,0,.06); }
     .header-inner { display:flex; align-items:center; justify-content:space-between; gap:18px; min-height:58px; }
     .brand { color:var(--text); font-size:14px; font-weight:730; letter-spacing:.01em; }
     .nav { display:flex; gap:18px; flex-wrap:wrap; }
@@ -46,23 +46,21 @@
 
     .hero { padding:44px 0 26px; }
     .hero h1 { font-size:36px; font-weight:760; letter-spacing:-1.2px; line-height:1.1; margin-bottom:8px; }
-    .hero .role { font-size:15px; color:#94b4cc; }
+    .hero .role { font-size:15px; color:#4a6378; }
     .hero .affil { color:var(--sub); margin-top:2px; }
-    .hero .bio { margin-top:16px; max-width:790px; color:#9db8cc; }
+    .hero .bio { margin-top:16px; max-width:790px; color:#4a6378; }
     .links { display:flex; flex-wrap:wrap; gap:8px 12px; margin-top:16px; }
     .links a {
       font-size:12.5px;
-      color:var(--text);
-      background:rgba(255,255,255,.07);
-      border:1px solid rgba(255,255,255,.12);
+      color:var(--blue);
+      background:rgba(37,99,235,.07);
+      border:1px solid rgba(37,99,235,.20);
       border-radius:999px;
       padding:7px 14px;
-      backdrop-filter:blur(8px);
-      -webkit-backdrop-filter:blur(8px);
-      box-shadow:0 2px 8px rgba(0,0,0,.20);
+      box-shadow:0 2px 8px rgba(0,0,0,.06);
     }
 
-    .section { padding:22px 0 24px; border-top:1px solid rgba(255,255,255,.55); scroll-margin-top:76px; }
+    .section { padding:22px 0 24px; border-top:1px solid rgba(0,0,0,.10); scroll-margin-top:76px; }
     .section:first-of-type { border-top:0; }
     h2 { font-size:17px; font-weight:730; letter-spacing:-.25px; margin-bottom:12px; display:flex; align-items:center; gap:10px; }
     .section-note { color:var(--sub); font-size:12.5px; margin:-2px 0 14px; }
@@ -70,37 +68,34 @@
     .research-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px 18px; }
     .research-item {
       padding:12px 13px 12px 14px;
-      border:1px solid rgba(255,255,255,.09);
-      border-left:3px solid rgba(96,165,250,.45);
+      border:1px solid rgba(37,99,235,.12);
+      border-left:3px solid rgba(37,99,235,.40);
       border-radius:12px;
-      background:rgba(10,18,36,.55);
-      backdrop-filter:blur(12px);
-      -webkit-backdrop-filter:blur(12px);
+      background:#ffffff;
+      box-shadow:0 2px 8px rgba(0,0,0,.04);
     }
     .research-item h3 { font-size:13.5px; font-weight:700; margin-bottom:2px; }
     .research-item p { color:var(--sub); font-size:12.9px; line-height:1.55; }
 
     .work-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
     .work-card {
-      border:1px solid rgba(255,255,255,.10);
+      border:1px solid rgba(0,0,0,.08);
       border-radius:var(--radius);
       overflow:hidden;
-      background:rgba(10,18,36,.65);
-      box-shadow:0 8px 32px rgba(0,0,0,.40), 0 1px 4px rgba(0,0,0,.20);
-      backdrop-filter:blur(16px);
-      -webkit-backdrop-filter:blur(16px);
+      background:#ffffff;
+      box-shadow:0 4px 16px rgba(0,0,0,.07), 0 1px 4px rgba(0,0,0,.04);
     }
     .work-card img {
       width:100%;
       aspect-ratio: 16 / 9;
       object-fit:contain;
-      background:#0a1428;
-      border-bottom:1px solid rgba(255,255,255,.08);
+      background:#f0f4f8;
+      border-bottom:1px solid rgba(0,0,0,.06);
     }
     .work-body { padding:14px 14px 15px; }
     .work-body h3 { font-size:14px; line-height:1.35; font-weight:730; margin-bottom:6px; }
     .work-meta { color:var(--sub); font-size:12px; margin-bottom:8px; }
-    .work-body p { color:#8aa4ba; font-size:12.9px; line-height:1.58; }
+    .work-body p { color:#4a6378; font-size:12.9px; line-height:1.58; }
     .highlights {
       margin:11px 0 0;
       padding:0;
@@ -111,9 +106,9 @@
     }
     .highlights li {
       font-size:12.3px;
-      color:#90aec0;
-      background:rgba(255,255,255,.06);
-      border:1px solid rgba(255,255,255,.10);
+      color:#4a6378;
+      background:rgba(37,99,235,.04);
+      border:1px solid rgba(37,99,235,.12);
       border-radius:10px;
       padding:7px 9px;
     }
@@ -126,10 +121,10 @@
     .pub-title a { color:var(--text); }
     .pub-title a:hover { color:var(--blue); }
     .pub-authors, .pub-venue { color:var(--sub); font-size:12.4px; line-height:1.45; margin-top:1px; }
-    .pub-authors strong { font-weight:650; color:#b0cce0; }
+    .pub-authors strong { font-weight:650; color:#1d4ed8; }
 
-    .contact-line { display:flex; flex-wrap:wrap; gap:8px 22px; color:#8aa4ba; font-size:13px; }
-    footer { padding:12px 0 28px; color:#445566; border-top:1px solid rgba(255,255,255,.08); font-size:12px; }
+    .contact-line { display:flex; flex-wrap:wrap; gap:8px 22px; color:#4a6378; font-size:13px; }
+    footer { padding:12px 0 28px; color:#8899aa; border-top:1px solid rgba(0,0,0,.08); font-size:12px; }
 
     @media (max-width: 860px) {
       .work-grid { grid-template-columns:1fr; }
@@ -150,31 +145,31 @@
     .blob { position:absolute; border-radius:50%; filter:blur(60px); will-change:transform; }
     .blob-1 {
       width:800px; height:800px;
-      background:radial-gradient(circle at 40% 40%, rgba(6,182,212,.58), transparent 60%);
+      background:radial-gradient(circle at 40% 40%, rgba(37,99,235,.10), transparent 60%);
       top:-220px; left:-240px;
       animation:blobDrift1 22s ease-in-out infinite;
     }
     .blob-2 {
       width:620px; height:620px;
-      background:radial-gradient(circle at 50% 50%, rgba(37,99,235,.50), transparent 60%);
+      background:radial-gradient(circle at 50% 50%, rgba(99,102,241,.08), transparent 60%);
       top:18%; right:-170px;
       animation:blobDrift2 28s ease-in-out infinite;
     }
     .blob-3 {
       width:540px; height:540px;
-      background:radial-gradient(circle at 55% 40%, rgba(16,185,129,.48), transparent 60%);
+      background:radial-gradient(circle at 55% 40%, rgba(5,150,105,.07), transparent 60%);
       bottom:4%; left:2%;
       animation:blobDrift3 20s ease-in-out infinite;
     }
     .blob-4 {
       width:440px; height:440px;
-      background:radial-gradient(circle at 50% 55%, rgba(56,189,248,.50), transparent 60%);
+      background:radial-gradient(circle at 50% 55%, rgba(37,99,235,.07), transparent 60%);
       bottom:26%; right:6%;
       animation:blobDrift1 32s ease-in-out infinite reverse;
     }
     .blob-5 {
       width:360px; height:360px;
-      background:radial-gradient(circle at 50% 50%, rgba(99,102,241,.38), transparent 60%);
+      background:radial-gradient(circle at 50% 50%, rgba(99,102,241,.06), transparent 60%);
       top:48%; left:36%;
       animation:blobDrift2 24s ease-in-out infinite reverse;
     }
@@ -223,11 +218,11 @@
 
     /* ── Link pills hover ───────────────────────────── */
     .links a { transition:transform .18s ease, box-shadow .18s ease, background .18s ease; }
-    .links a:hover { transform:translateY(-2px); box-shadow:0 5px 16px rgba(0,0,0,.30); background:rgba(255,255,255,.12); text-decoration:none; }
+    .links a:hover { transform:translateY(-2px); box-shadow:0 3px 12px rgba(37,99,235,.20); background:rgba(37,99,235,.12); text-decoration:none; }
 
     /* ── Publication row hover ──────────────────────── */
     .publication { border-radius:8px; padding:6px 6px; margin:-6px -6px; transition:background .18s ease; }
-    .publication:hover { background:rgba(255,255,255,.05); }
+    .publication:hover { background:rgba(37,99,235,.04); }
 
     /* ── Reduced motion ─────────────────────────────── */
     @media (prefers-reduced-motion:reduce) {
@@ -237,7 +232,7 @@
       .reveal { opacity:1; transform:none; transition:none; }
       .work-card,.research-item { transition:none; }
       .site-header::before { animation:none; }
-      .hero h1 { background:none; -webkit-text-fill-color:#dde6f0; color:#dde6f0; }
+      .hero h1 { background:none; -webkit-text-fill-color:#1e2d3d; color:#1e2d3d; }
     }
 
     /* ── Page accent shimmer bar ─────────────────────── */
@@ -263,12 +258,12 @@
       flex-shrink:0;
       width:4px; height:17px;
       border-radius:2px;
-      background:linear-gradient(to bottom,#60a5fa,#34d399);
+      background:linear-gradient(to bottom,#2563eb,#059669);
     }
 
     /* ── Hero gradient name ──────────────────────────── */
     .hero h1 {
-      background:linear-gradient(130deg,#60a5fa 0%,#818cf8 45%,#34d399 100%);
+      background:linear-gradient(130deg,#1d4ed8 0%,#6366f1 45%,#059669 100%);
       -webkit-background-clip:text;
       -webkit-text-fill-color:transparent;
       background-clip:text;
@@ -276,12 +271,12 @@
     }
 
     /* ── Work card top accent ────────────────────────── */
-    .work-card { border-top:2px solid rgba(96,165,250,.50); }
+    .work-card { border-top:2px solid rgba(37,99,235,.35); }
 
     /* ── Dot-grid texture ────────────────────────────── */
     .bg-dots {
       position:fixed; inset:0; z-index:-1; pointer-events:none;
-      background-image:radial-gradient(circle, rgba(96,165,250,.12) 1px, transparent 1px);
+      background-image:radial-gradient(circle, rgba(37,99,235,.06) 1px, transparent 1px);
       background-size:28px 28px;
     }
 
@@ -290,16 +285,16 @@
       display:inline-flex;
       align-items:center;
       font-size:11px; font-weight:600; letter-spacing:.02em;
-      color:#60a5fa;
-      background:rgba(96,165,250,.12);
-      border:1px solid rgba(96,165,250,.25);
+      color:#2563eb;
+      background:rgba(37,99,235,.07);
+      border:1px solid rgba(37,99,235,.20);
       border-radius:4px;
       padding:1px 7px;
       margin-top:3px;
     }
 
     /* ── Research item hover left border ─────────────── */
-    .research-item:hover { border-left-color:rgba(96,165,250,.85); }
+    .research-item:hover { border-left-color:rgba(37,99,235,.80); }
   </style>
 </head>
 <body>
@@ -315,7 +310,6 @@
     <div class="container header-inner">
       <a class="brand" href="#top">Chengwei Zhou</a>
       <nav class="nav" aria-label="Page navigation">
-        <a href="#about">About</a>
         <a href="#research">Research</a>
         <a href="#featured">Featured Work</a>
         <a href="#publications">Publications</a>
@@ -339,10 +333,6 @@
       </div>
     </section>
 
-    <section id="about" class="section">
-      <h2>About</h2>
-      <p style="max-width:800px;color:#8aa4ba;">My work bridges ML algorithms and real-world deployment constraints. On the <em>algorithm</em> side, I study diffusion language models, reinforcement learning, decoding strategies, and agentic reasoning. On the <em>systems</em> side, I work on efficient transformers, multimodal biomedical intelligence, and near-sensor computing for low-power settings. My current focus is on VLA models and world models for embodied AI.</p>
-    </section>
 
     <section id="research" class="section">
       <h2>Research Interests</h2>
@@ -433,14 +423,6 @@
           </div>
         </article>
         <article class="publication">
-          <span class="pub-year">2025</span>
-          <div>
-            <div class="pub-title"><a href="https://arxiv.org/abs/2511.19718" target="_blank" rel="noopener noreferrer">Rethinking Vision Transformer Depth via Structural Reparameterization</a></div>
-            <div class="pub-authors"><strong>C. Zhou</strong>, V. Chaudhary, and G. Datta</div>
-            <div class="pub-venue">arXiv preprint</div>
-          </div>
-        </article>
-        <article class="publication">
           <span class="pub-year">2026</span>
           <div>
             <div class="pub-title">SpikeCLR: Self-Supervised Contrastive Learning for Visual Representations with Spiking Neural Networks</div>
@@ -467,89 +449,17 @@
         <article class="publication">
           <span class="pub-year">2026</span>
           <div>
-            <div class="pub-title">BRIDGE-EEG: Bridging Self-Supervised Pretraining and Efficient Deployment for Cross-Dataset EEG Classification</div>
-            <div class="pub-authors">M. Chowdhury, <strong>C. Zhou</strong>, H. Yu, G. Datta, and S. Sen</div>
-            <div class="pub-venue">IEEE JBHI 2026</div>
-          </div>
-        </article>
-        <article class="publication">
-          <span class="pub-year">2027</span>
-          <div>
-            <div class="pub-title">EEG2MCU: Sensing-to-Execution Co-Design for Wearable EEG Inference</div>
-            <div class="pub-authors">S. Yukawa, M. Roychowdhury, A. Sanyal, <strong>C. Zhou</strong>, S. Sen, and G. Datta</div>
-            <div class="pub-venue">DATE 2027</div>
-          </div>
-        </article>
-        <article class="publication">
-          <span class="pub-year">2027</span>
-          <div>
-            <div class="pub-title">A Time-Encoded Analog Photonic Interposer for Energy-Efficient Integration of Analog Vision Sensors and Analog Accelerators</div>
-            <div class="pub-authors">S. Chakraborty, Z. Yin, X. Chen, <strong>C. Zhou</strong>, G. Datta, and A. Jaiswal</div>
-            <div class="pub-venue">ASP-DAC 2027</div>
-          </div>
-        </article>
-        <article class="publication">
-          <span class="pub-year">2026</span>
-          <div>
-            <div class="pub-title">Opto-ViT-v2: Noise-Resilient On-Chip Fine-Tuning for Photonic Near-Sensor Vision Transformer Accelerators</div>
-            <div class="pub-authors">X. Chen, D. Najafi, M. Morsali, <strong>C. Zhou</strong>, Z. Ghanaatianjobzari, M. Nikdast, S. Angizi, and G. Datta</div>
-            <div class="pub-venue">ICCAD 2026</div>
-          </div>
-        </article>
-        <article class="publication">
-          <span class="pub-year">2026</span>
-          <div>
-            <div class="pub-title">Light-Bound Transformers: Hardware-Anchored Robustness for Silicon-Photonic Computer Vision Systems</div>
-            <div class="pub-authors">X. Chen, D. Najafi, <strong>C. Zhou</strong>, P. Mercati, A. Roohi, M. Imani, M. Nikdast, S. Angizi, and G. Datta</div>
-            <div class="pub-venue">DAC 2026</div>
-          </div>
-        </article>
-        <article class="publication">
-          <span class="pub-year">2026</span>
-          <div>
             <div class="pub-title">BladderFormer: A Streaming Transformer for Real-Time Urological State Monitoring</div>
             <div class="pub-authors"><strong>C. Zhou</strong>, S. Majerus, and G. Datta</div>
             <div class="pub-venue">ICASSP 2026</div>
           </div>
         </article>
         <article class="publication">
-          <span class="pub-year">2026</span>
-          <div>
-            <div class="pub-title">LE-NeuS: Latency-Efficient Neuro-Symbolic Video Understanding via Adaptive Temporal Verification</div>
-            <div class="pub-authors">S. Liang, S. Shah, <strong>C. Zhou</strong>, S. P. Sharan, H. Goel, A. Swaisi, S. Chinchali, and G. Datta</div>
-            <div class="pub-venue">NeuS 2026</div>
-          </div>
-        </article>
-        <article class="publication">
-          <span class="pub-year">2026</span>
-          <div>
-            <div class="pub-title">Streaming Intelligence at the Pixel: A Vision for Next-Generation In-Sensor Computing</div>
-            <div class="pub-authors"><strong>C. Zhou</strong>, X. Chen, S. Angizi, B. Chatterjee, S. Bhunia, and G. Datta</div>
-            <div class="pub-venue">ISVLSI 2026 <span style="font-size:10px;opacity:.65">[Invited]</span></div>
-          </div>
-        </article>
-        <article class="publication">
-          <span class="pub-year">2026</span>
-          <div>
-            <div class="pub-title">Silicon Photonics for Edge Vision Transformers: From Efficient Inference to On-Chip Adaptation</div>
-            <div class="pub-authors">M. Morsali, <strong>C. Zhou</strong>, D. Najafi, X. Chen, Z. Ghanaatian, A. Roohi, M. Nikdast, G. Datta, and S. Angizi</div>
-            <div class="pub-venue">ISVLSI 2026 <span style="font-size:10px;opacity:.65">[Invited]</span></div>
-          </div>
-        </article>
-        <article class="publication">
-          <span class="pub-year">2026</span>
-          <div>
-            <div class="pub-title">Shallow Enough? A Cross-Architecture Study of Ultra-Low-Depth Neural Networks for Edge Inference</div>
-            <div class="pub-authors"><strong>C. Zhou</strong>, H. Yu, S. Yukawa, D. Najafi, S. Angizi, and G. Datta</div>
-            <div class="pub-venue">GLSVLSI 2026 <span style="font-size:10px;opacity:.65">[Invited]</span></div>
-          </div>
-        </article>
-        <article class="publication">
           <span class="pub-year">2025</span>
           <div>
-            <div class="pub-title">Opto-ViT: Architecting a Near-Sensor Region of Interest-Aware Vision Transformer Accelerator with Silicon Photonics</div>
-            <div class="pub-authors">M. Morsali, <strong>C. Zhou</strong>, D. Najafi, S. Sarkar, P. Mercati, N. Khoshavi, P. Beerel, M. Nikdast, G. Datta, and S. Angizi</div>
-            <div class="pub-venue">ICCAD 2025</div>
+            <div class="pub-title"><a href="https://arxiv.org/abs/2511.19718" target="_blank" rel="noopener noreferrer">Rethinking Vision Transformer Depth via Structural Reparameterization</a></div>
+            <div class="pub-authors"><strong>C. Zhou</strong>, V. Chaudhary, and G. Datta</div>
+            <div class="pub-venue">arXiv preprint</div>
           </div>
         </article>
         <article class="publication">
@@ -558,30 +468,6 @@
             <div class="pub-title">UnaryEdge: Time-Domain In-Sensor Neural Processing for Smart Healthcare</div>
             <div class="pub-authors"><strong>C. Zhou</strong>, M. Moghadam, S. Aygun, M. Najafi, and G. Datta</div>
             <div class="pub-venue">BioCAS 2025</div>
-          </div>
-        </article>
-        <article class="publication">
-          <span class="pub-year">2025</span>
-          <div>
-            <div class="pub-title">A Pathway to Near Tissue Computing through Processing-in-CTIA Pixels for Biomedical Applications</div>
-            <div class="pub-authors">Z. Yin, S. Chakraborty, A. Singh, <strong>C. Zhou</strong>, G. Datta, and A. Jaiswal</div>
-            <div class="pub-venue">IEEE Trans. Circuits Syst. II</div>
-          </div>
-        </article>
-        <article class="publication">
-          <span class="pub-year">2025</span>
-          <div>
-            <div class="pub-title">Invited: A Hardware-Algorithm Vision for In-Sensor Intelligence</div>
-            <div class="pub-authors"><strong>C. Zhou</strong> and G. Datta</div>
-            <div class="pub-venue">ISVLSI 2025 <span style="font-size:10px;opacity:.65">[Invited]</span></div>
-          </div>
-        </article>
-        <article class="publication">
-          <span class="pub-year">2025</span>
-          <div>
-            <div class="pub-title">Analog vs. Digital In-Sensor Computing: A Tale of Two Paradigms</div>
-            <div class="pub-authors">G. Datta and <strong>C. Zhou</strong></div>
-            <div class="pub-venue">GLSVLSI 2025 <span style="font-size:10px;opacity:.65">[Invited]</span></div>
           </div>
         </article>
       </div>
