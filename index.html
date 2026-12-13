@@ -49,16 +49,8 @@
     .hero .role { font-size:15px; color:#4a6378; }
     .hero .affil { color:var(--sub); margin-top:2px; }
     .hero .bio { margin-top:16px; max-width:790px; color:#4a6378; }
-    .links { display:flex; flex-wrap:wrap; gap:8px 12px; margin-top:16px; }
-    .links a {
-      font-size:12.5px;
-      color:var(--blue);
-      background:rgba(37,99,235,.07);
-      border:1px solid rgba(37,99,235,.20);
-      border-radius:999px;
-      padding:7px 14px;
-      box-shadow:0 2px 8px rgba(0,0,0,.06);
-    }
+    .links { display:flex; flex-wrap:wrap; gap:6px 18px; margin-top:14px; }
+    .links a { font-size:13.5px; color:var(--blue); }
 
     .section { padding:22px 0 24px; border-top:1px solid rgba(0,0,0,.10); scroll-margin-top:76px; }
     .section:first-of-type { border-top:0; }
@@ -239,8 +231,7 @@
     .nav a:hover::after { width:100%; }
 
     /* ── Link pills hover ───────────────────────────── */
-    .links a { transition:transform .18s ease, box-shadow .18s ease, background .18s ease; }
-    .links a:hover { transform:translateY(-2px); box-shadow:0 3px 12px rgba(37,99,235,.20); background:rgba(37,99,235,.12); text-decoration:none; }
+    .links a:hover { text-decoration:underline; }
 
     /* ── Publication row hover ──────────────────────── */
     .publication { border-radius:8px; padding:6px 6px; margin:-6px -6px; transition:background .18s ease; }
