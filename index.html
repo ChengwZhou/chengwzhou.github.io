@@ -509,7 +509,7 @@
       var n = cards.length, cur = 0;
       var GAP = 20;
 
-      function cW(){ return wrap.offsetWidth < 560 ? Math.round(wrap.offsetWidth * .88) : Math.round(wrap.offsetWidth * .80); }
+      function cW(){ return wrap.offsetWidth < 560 ? Math.round(wrap.offsetWidth * .80) : Math.round(wrap.offsetWidth * .64); }
       function setWidths(){ cards.forEach(function(c){ c.style.width = cW() + 'px'; }); }
       function txOffset(i){ return (wrap.offsetWidth - cW()) / 2 - i * (cW() + GAP); }
 
