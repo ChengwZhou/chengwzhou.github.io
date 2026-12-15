@@ -369,12 +369,6 @@
       window.addEventListener('resize', function(){ setWidths(); goTo(cur); });
       setWidths(); goTo(0);
     })();
-
-    /* ── Video playback rate ── */
-    document.querySelectorAll('.work-card video').forEach(function(v){
-      v.playbackRate = 0.75;
-      v.addEventListener('loadedmetadata', function(){ v.playbackRate = 0.75; });
-    });
   </script>
 </body>
 </html>
