@@ -107,6 +107,14 @@
       background:#f0f4f8;
       border-bottom:1px solid rgba(0,0,0,.06);
     }
+    .work-card video {
+      width:100%;
+      aspect-ratio: 16 / 9;
+      object-fit:cover;
+      background:#f0f4f8;
+      border-bottom:1px solid rgba(0,0,0,.06);
+      display:block;
+    }
     .work-body { padding:11px 14px 12px; }
     .work-body h3 { font-size:14px; line-height:1.35; font-weight:730; margin-bottom:6px; }
     .work-meta { color:var(--sub); font-size:12px; margin-bottom:8px; }
@@ -329,12 +337,11 @@
     <section class="hero">
       <h1>Chengwei Zhou</h1>
       <div class="role">Ph.D. Student in Computer Engineering</div>
-      <div class="affil">Case Western Reserve University · <a href="https://datta-research-group.github.io/" target="_blank" rel="noopener noreferrer">Datta Research Group</a> · Advised by Prof. <a href="https://engineering.case.edu/faculty/Gourav-Datta" target="_blank" rel="noopener noreferrer">Gourav Datta</a></div>
+      <div class="affil">Case Western Reserve University · <a href="https://datta-research-group.github.io/" target="_blank" rel="noopener noreferrer">Datta Research Group</a> · Advised by Prof. Gourav Datta</div>
       <p class="bio">I build efficient and adaptive AI systems — from diffusion language models and reasoning agents to vision architectures, biomedical AI, and edge intelligence. I am currently focused on <strong>vision-language-action (VLA) models</strong> and <strong>world models</strong> for embodied intelligence.</p>
       <div class="links" aria-label="Academic profiles">
         <a href="mailto:cxz760@case.edu">Email</a>
         <a href="https://scholar.google.com/citations?user=hqeqwG0AAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-        <a href="https://datta-research-group.github.io/" target="_blank" rel="noopener noreferrer">Lab Website</a>
         <a href="https://github.com/ChengwZhou" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://www.linkedin.com/in/chengwei-zhou-5a82bb267/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </div>
@@ -390,6 +397,18 @@
             </div>
           </div>
         </article>
+
+        <article class="work-card">
+          <video src="demo_plansketch.mp4" autoplay loop muted playsinline></video>
+          <div class="work-body">
+            <h3>Sketch-and-Act</h3>
+            <div class="work-meta">Diffusion language agents · planning · 2026</div>
+            <p>A planning paradigm for diffusion language agents using plan sketches with shared variables. Guides evidence acquisition during execution and selectively revises the plan when failures persist. Achieves 12–24 pp improvement on embodied benchmarks with 1.5–2.7× speedup over autoregressive agents.</p>
+            <div class="work-links">
+              <a href="https://arxiv.org/abs/2612.21593" target="_blank" rel="noopener noreferrer">Paper</a>
+            </div>
+          </div>
+        </article>
         </div><!-- /.carousel-track -->
         <button class="carousel-btn carousel-prev" aria-label="Previous slide">&#8592;</button>
         <button class="carousel-btn carousel-next" aria-label="Next slide">&#8594;</button>
@@ -400,6 +419,14 @@
     <section id="publications" class="section">
       <h2>Selected Publications</h2>
       <div class="pub-list">
+        <article class="publication">
+          <span class="pub-year">2026</span>
+          <div>
+            <div class="pub-title"><a href="https://arxiv.org/abs/2612.21593" target="_blank" rel="noopener noreferrer">Sketch-and-Act: Rethinking Planning for Diffusion Language Agents</a></div>
+            <div class="pub-authors"><strong>C. Zhou</strong>, Z. Jia, M. Pedram, and G. Datta</div>
+            <div class="pub-venue">arXiv preprint</div>
+          </div>
+        </article>
         <article class="publication">
           <span class="pub-year">2026</span>
           <div>
@@ -555,6 +582,12 @@
       window.addEventListener('resize', function(){ setWidths(); goTo(cur); });
       setWidths(); goTo(0);
     })();
+
+    /* ── Video playback rate ── */
+    document.querySelectorAll('.work-card video').forEach(function(v){
+      v.playbackRate = 0.75;
+      v.addEventListener('loadedmetadata', function(){ v.playbackRate = 0.75; });
+    });
   </script>
 </body>
 </html>
